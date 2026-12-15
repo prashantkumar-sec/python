@@ -57,7 +57,7 @@ python <file_name>.py
 - [x] Regex with the `re` module
 - [x] First practice project (Password Strength Checker)
 - [x] Regex-based SSH log parser
-- [ ] Log analysis and threat detection tool
+- [x] Log analysis and threat detection tool
 - [ ] Networking automation scripts
 - [ ] DSA practice in Python (HackerRank / LeetCode)
 
